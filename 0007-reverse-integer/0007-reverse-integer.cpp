@@ -1,16 +1,24 @@
+#include <climits>
+
 class Solution {
 public:
     int reverse(int x) {
-        long rev = 0 ;
-        while(x!=0){
-            int dig = x %10;
-            rev = rev * 10 + dig;
-            x/=10;
-            if(rev > INT_MAX || rev < INT_MIN){
+        int res = 0;
+
+        while (x != 0) {
+            int digit = x % 10;
+            x /= 10;
+
+            if (res > INT_MAX / 10 || (res == INT_MAX / 10 && digit > 7)) {
                 return 0;
             }
-        }
-        return (int)rev;
+            if (res < INT_MIN / 10 || (res == INT_MIN / 10 && digit < -8)) {
+                return 0;
+            }
 
+            res = res * 10 + digit;
+        }
+
+        return res;
     }
 };
