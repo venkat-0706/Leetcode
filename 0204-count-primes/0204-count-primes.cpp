@@ -1,17 +1,28 @@
 class Solution {
 public:
-    int countPrimes(int n) {
-        vector<int>v(n+1,1);
-        int count = 0;
-        for(long long i=2;i<=sqrt(n);i++){
-            if(v[i]){
-                for(long long j = i*i;j<n;j+=i){
-                    v[j] = 0;
-                }
+    bool isPrime(int num){
+        if(num <=1){
+            return false;
+        }
+        if(num == 2 || num ==3){
+            return true;
+        }
+        if(num%2 ==0 || num%3 == 0){
+            return false;
+        }
+        for(int i=5;i*i <= num;i+=6){
+            if(num%i == 0 || num%(i+2) == 0){
+                return false;
             }
         }
-        for(int i=2;i<n;i++){
-            if (v[i])count++;
+        return true;
+    }
+    int countPrimes(int n) {
+        int count = 0;
+        for(int i=0;i<n;i++){
+            if(isPrime(i)){
+                count ++;
+            }
         }
         return count;
     }
