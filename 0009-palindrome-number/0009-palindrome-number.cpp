@@ -1,16 +1,13 @@
 class Solution {
 public:
     bool isPalindrome(int x) {
-        long long int rev =0 , n=x;
-        if(x<0){
-            return false;
+        size_t temp = x;
+        size_t res = 0;
+        while(x > 0){
+            size_t digit = x % 10;
+            res = res *10 + digit;
+            x = x/10;
         }
-        while(x!=0){
-            rev *=  10;
-            rev += (x%10);
-            x  /=  10;
-        }
-        if(n==rev) return 1;
-        else return 0;
+        return res == temp;
     }
 };
