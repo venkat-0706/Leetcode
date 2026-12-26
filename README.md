@@ -119,6 +119,7 @@ https://leetcode.com/submissions/#/1
 | [0165-compare-version-numbers](https://github.com/venkat-0706/leetcode/tree/master/0165-compare-version-numbers) |
 | [0166-fraction-to-recurring-decimal](https://github.com/venkat-0706/leetcode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0187-repeated-dna-sequences](https://github.com/venkat-0706/leetcode/tree/master/0187-repeated-dna-sequences) |
+| [0242-valid-anagram](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0242-valid-anagram) |
 | [0306-additive-number](https://github.com/venkat-0706/leetcode/tree/master/0306-additive-number) |
 | [0344-reverse-string](https://github.com/venkat-0706/leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/venkat-0706/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
@@ -623,6 +624,7 @@ https://leetcode.com/submissions/#/1
 | [0187-repeated-dna-sequences](https://github.com/venkat-0706/leetcode/tree/master/0187-repeated-dna-sequences) |
 | [0202-happy-number](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/venkat-0706/leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/venkat-0706/leetcode/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/venkat-0706/leetcode/tree/master/0389-find-the-difference) |
@@ -731,6 +733,7 @@ https://leetcode.com/submissions/#/1
 | [0088-merge-sorted-array](https://github.com/venkat-0706/leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/venkat-0706/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/venkat-0706/leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/venkat-0706/leetcode/tree/master/0389-find-the-difference) |
 | [0628-maximum-product-of-three-numbers](https://github.com/venkat-0706/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
