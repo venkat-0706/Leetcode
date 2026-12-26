@@ -1,17 +1,21 @@
+#include <algorithm>
+#include <vector>
+
 class Solution {
 public:
-    void rotate(vector<int>& nums, int k) {
-        int n = nums.size();
-        k = k % n; 
-        vector<int> temp;
-        for(int i = n - k; i < n; i++) {
-            temp.push_back(nums[i]);
+    void rotate(std::vector<int>& nums, int k) {
+        int n = static_cast<int>(nums.size());
+        if (n <= 1) {
+            return;
         }
-        for(int i = n - k - 1; i >= 0; i--) {
-            nums[i + k] = nums[i];
+
+        k %= n;
+        if (k == 0) {
+            return;
         }
-        for(int i = 0; i < k; i++) {
-            nums[i] = temp[i];
-        }
+
+        std::reverse(nums.begin(), nums.end());
+        std::reverse(nums.begin(), nums.begin() + k);
+        std::reverse(nums.begin() + k, nums.end());
     }
 };
