@@ -69,6 +69,7 @@ https://leetcode.com/submissions/#/1
 | [0189-rotate-array](https://github.com/venkat-0706/leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/venkat-0706/leetcode/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/venkat-0706/leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/venkat-0706/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/venkat-0706/leetcode/tree/master/0392-is-subsequence) |
@@ -353,6 +354,7 @@ https://leetcode.com/submissions/#/1
 | [0260-single-number-iii](https://github.com/venkat-0706/leetcode/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/venkat-0706/leetcode/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0396-rotate-function](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0396-rotate-function) |
 | [0407-trapping-rain-water-ii](https://github.com/venkat-0706/leetcode/tree/master/0407-trapping-rain-water-ii) |
 | [0417-pacific-atlantic-water-flow](https://github.com/venkat-0706/leetcode/tree/master/0417-pacific-atlantic-water-flow) |
@@ -1001,6 +1003,7 @@ https://leetcode.com/submissions/#/1
 | [0240-search-a-2d-matrix-ii](https://github.com/venkat-0706/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0278-first-bad-version) |
+| [0287-find-the-duplicate-number](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0367-valid-perfect-square](https://github.com/venkat-0706/leetcode/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/venkat-0706/leetcode/tree/master/0374-guess-number-higher-or-lower) |
 | [0540-single-element-in-a-sorted-array](https://github.com/venkat-0706/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -1134,6 +1137,7 @@ https://leetcode.com/submissions/#/1
 | [0231-power-of-two](https://github.com/venkat-0706/leetcode/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/venkat-0706/leetcode/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/venkat-0706/leetcode/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/venkat-0706/leetcode/tree/master/0371-sum-of-two-integers) |
@@ -1794,6 +1798,7 @@ https://leetcode.com/submissions/#/1
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0202-happy-number) |
+| [0287-find-the-duplicate-number](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0287-find-the-duplicate-number) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -1814,4 +1819,8 @@ https://leetcode.com/submissions/#/1
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0075-sort-colors) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
