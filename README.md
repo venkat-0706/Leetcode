@@ -111,6 +111,7 @@ https://leetcode.com/submissions/#/1
 | [0038-count-and-say](https://github.com/venkat-0706/leetcode/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/venkat-0706/leetcode/tree/master/0043-multiply-strings) |
 | [0044-wildcard-matching](https://github.com/venkat-0706/leetcode/tree/master/0044-wildcard-matching) |
+| [0049-group-anagrams](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/venkat-0706/leetcode/tree/master/0067-add-binary) |
 | [0115-distinct-subsequences](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/venkat-0706/leetcode/tree/master/0125-valid-palindrome) |
@@ -326,6 +327,7 @@ https://leetcode.com/submissions/#/1
 | [0042-trapping-rain-water](https://github.com/venkat-0706/leetcode/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/venkat-0706/leetcode/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/venkat-0706/leetcode/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/venkat-0706/leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/venkat-0706/leetcode/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/venkat-0706/leetcode/tree/master/0066-plus-one) |
@@ -621,6 +623,7 @@ https://leetcode.com/submissions/#/1
 | [0012-integer-to-roman](https://github.com/venkat-0706/leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0013-roman-to-integer) |
 | [0041-first-missing-positive](https://github.com/venkat-0706/leetcode/tree/master/0041-first-missing-positive) |
+| [0049-group-anagrams](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0049-group-anagrams) |
 | [0140-word-break-ii](https://github.com/venkat-0706/leetcode/tree/master/0140-word-break-ii) |
 | [0166-fraction-to-recurring-decimal](https://github.com/venkat-0706/leetcode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0169-majority-element](https://github.com/venkat-0706/leetcode/tree/master/0169-majority-element) |
@@ -734,6 +737,7 @@ https://leetcode.com/submissions/#/1
 | [0015-3sum](https://github.com/venkat-0706/leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/venkat-0706/leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/venkat-0706/leetcode/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/venkat-0706/CodeArena-Leetcode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/venkat-0706/leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/venkat-0706/leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/venkat-0706/leetcode/tree/master/0169-majority-element) |
